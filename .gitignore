@@ -1,0 +1,13 @@
+build/
+.venv/
+__pycache__/
+*.pyc
+*.c
+*.c.h
+*.c.l.h
+*.i
+results/*.f32
+results/*.log
+results/text_*.txt
+results/d_*.f32
+!src/*.c

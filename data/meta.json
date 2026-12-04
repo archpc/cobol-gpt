@@ -1,0 +1,13 @@
+{
+ "cfg": {
+  "vocab": 65,
+  "block": 64,
+  "n_layer": 2,
+  "n_head": 4,
+  "n_embd": 64,
+  "mlp": 4,
+  "eps": 1e-05
+ },
+ "chars": "\n !$&',-.3:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+ "n_entries": 22
+}
